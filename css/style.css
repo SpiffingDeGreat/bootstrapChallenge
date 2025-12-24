@@ -1,0 +1,17 @@
+/* #newsletter .input-group{
+    height: 50px;
+    width: 40px;
+} */
+#showcase img{
+    height: 440px;
+    width: 400px;
+}
+#instructor img{
+    height: 100px;
+    width: 90px;
+}
+/* @media(min-height: 768){
+    #react-icon{
+        height: 600px;
+    }
+} */
